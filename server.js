@@ -16,6 +16,11 @@ if (!process.env.OPENROUTER_API_KEY) {
 app.use(express.json());
 app.use(express.static('public'));
 
+// Na Vercel o express.static não serve a página inicial, então mandamos para o index.html
+app.get('/', (req, res) => {
+  res.redirect('/index.html');
+});
+
 // Recebe os ingredientes e devolve 3 receitas sugeridas pela IA
 app.post('/api/receitas', async (req, res) => {
   const ingredientes = req.body.ingredientes;
