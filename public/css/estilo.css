@@ -1,0 +1,22 @@
+body {
+  background-color: #f6f8f5;
+}
+
+.destaque {
+  background-color: #e8f5e9;
+  border-radius: 1rem;
+  padding: 3rem 2rem;
+}
+
+.passo {
+  font-size: 2rem;
+}
+
+.card-title {
+  color: #198754;
+}
+
+footer {
+  color: #6c757d;
+  font-size: 0.9rem;
+}

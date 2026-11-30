@@ -1,0 +1,14 @@
+{
+  "name": "receita-da-geladeira",
+  "version": "1.0.0",
+  "description": "Sugere receitas com IA a partir dos ingredientes que você tem em casa",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
