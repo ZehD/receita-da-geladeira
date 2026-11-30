@@ -2,6 +2,10 @@
 
 Projeto da Avaliação 3. Você informa os ingredientes que tem em casa e uma IA sugere 3 receitas, com o modo de preparo e o que falta comprar.
 
+**Site no ar:** https://receita-da-geladeira.vercel.app
+
+A cada push na branch `main`, a Vercel publica o site de novo automaticamente. Cada pull request ganha um link de prévia.
+
 ## Tecnologias
 
 - HTML, CSS e JavaScript
