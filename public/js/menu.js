@@ -3,6 +3,7 @@
 const paginas = [
   { nome: 'Início', link: 'index.html' },
   { nome: 'Nova busca', link: 'ingredientes.html' },
+  { nome: 'Favoritas', link: 'favoritas.html' },
   { nome: 'Histórico', link: 'historico.html' },
   { nome: 'Sobre', link: 'sobre.html' },
 ];
