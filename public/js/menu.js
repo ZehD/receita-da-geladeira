@@ -3,6 +3,7 @@
 const paginas = [
   { nome: 'Início', link: 'index.html' },
   { nome: 'Nova busca', link: 'ingredientes.html' },
+  { nome: 'Histórico', link: 'historico.html' },
 ];
 
 function montarMenu() {
