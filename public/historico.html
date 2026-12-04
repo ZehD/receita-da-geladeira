@@ -4,15 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Histórico | Receita da Geladeira</title>
+  <!-- Bootstrap pelo CDN (estilos prontos: grid, cards, botões...) -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Nossos estilos (cor de fundo, cor dos títulos...) -->
   <link href="css/estilo.css" rel="stylesheet">
 </head>
 <body>
+  <!-- O menu é montado aqui pelo js/menu.js -->
   <div id="menu"></div>
 
   <main class="container py-4" style="max-width: 760px;">
     <div class="d-flex justify-content-between align-items-center mb-3">
       <h1 class="h3 mb-0">Últimas buscas</h1>
+      <!-- Chama a função limparHistorico() do js/historico.js. btn-outline-danger = borda vermelha -->
       <button id="botao-limpar" class="btn btn-outline-danger btn-sm" onclick="limparHistorico()">Limpar histórico</button>
     </div>
 
@@ -20,9 +24,11 @@
       Nenhuma busca feita ainda. <a href="ingredientes.html" class="alert-link">Fazer a primeira</a>
     </div>
 
+    <!-- As buscas são montadas aqui pelo js/historico.js -->
     <ul id="lista-historico" class="list-group"></ul>
   </main>
 
+  <!-- JavaScript do Bootstrap (faz funcionar o menu no celular, o collapse e os modais) -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="js/menu.js"></script>
   <script src="js/historico.js"></script>

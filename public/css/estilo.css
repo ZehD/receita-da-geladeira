@@ -1,21 +1,28 @@
+/* Estilos nossos, que o Bootstrap não tem. Vale para todas as páginas. */
+
+/* Cor de fundo de todas as páginas. Para mudar, troque o código da cor (ex.: #fff8e1) */
 body {
   background-color: #f6f8f5;
 }
 
+/* Quadro verde-claro do topo da página inicial (index.html) */
 .destaque {
   background-color: #e8f5e9;
-  border-radius: 1rem;
+  border-radius: 1rem; /* cantos arredondados */
   padding: 3rem 2rem;
 }
 
+/* Tamanho dos emojis dos 3 passos da página inicial */
 .passo {
   font-size: 2rem;
 }
 
+/* Cor dos títulos dos cards (nome das receitas) */
 .card-title {
   color: #198754;
 }
 
+/* Rodapé da página inicial */
 footer {
   color: #6c757d;
   font-size: 0.9rem;

@@ -1,0 +1,15 @@
+# Roda os testes sozinho a cada push e a cada pull request
+name: Testes
+
+on: [push, pull_request]
+
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm install
+      - run: npm test

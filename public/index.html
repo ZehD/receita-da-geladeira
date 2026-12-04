@@ -4,20 +4,26 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Início | Receita da Geladeira</title>
+  <!-- Bootstrap pelo CDN (estilos prontos: grid, cards, botões...) -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Nossos estilos (cor de fundo, cor dos títulos...) -->
   <link href="css/estilo.css" rel="stylesheet">
 </head>
 <body>
+  <!-- O menu é montado aqui pelo js/menu.js -->
   <div id="menu"></div>
 
   <main class="container py-4">
+    <!-- Quadro do topo. O texto é o <h1> e o <p>; a cor do fundo é a classe .destaque do estilo.css -->
     <section class="destaque text-center mb-5">
       <h1 class="display-5 fw-bold">O que tem na sua geladeira?</h1>
       <p class="lead">Diga os ingredientes que você tem em casa e a nossa IA sugere receitas para você fazer agora.</p>
+      <!-- btn-success = botão verde, btn-lg = grande. Troque success por primary, danger, dark... -->
       <a href="ingredientes.html" class="btn btn-success btn-lg mt-2">Começar</a>
     </section>
 
     <h2 class="h4 mb-3">Como funciona</h2>
+    <!-- Os 3 passos: row é a linha e cada col-md-4 ocupa 4 das 12 colunas (3 por linha) -->
     <div class="row text-center">
       <div class="col-md-4 mb-3">
         <div class="card h-100">
@@ -51,6 +57,7 @@
 
   <footer class="text-center py-4">Receita da Geladeira · Avaliação 3</footer>
 
+  <!-- JavaScript do Bootstrap (faz funcionar o menu no celular, o collapse e os modais) -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="js/menu.js"></script>
 </body>
